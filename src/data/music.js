@@ -112,7 +112,7 @@ export default [
         name: "Jetpacks",
         artist: "Von Kaiser",
         notes: `
-					Big shocker a synthwave song 😅. The little guitar riff during the hook 
+					Big shocker a synthwave song. The little guitar riff during the hook 
 					sounds an awful lot like riff from <a href="https://open.spotify.com/track/4PMmwowVLOajPdiKnrU1vK?si=9295301e20594854">Sunset</a> 
 					by The Midnight (one of my favorite bands). 
 					This is what I call driving music. I can totally jam out and belt to this.
@@ -133,7 +133,7 @@ export default [
         artist: "Sincere Engineer",
         notes: `
 					Sincere Engineer's sound reminds me a bit of one of my favorites 
-					<a href="https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG?si=5e24169818d94b5d">Phoebe Bridgers 🎶.</a> 
+					<a href="https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG?si=5e24169818d94b5d">Phoebe Bridgers.</a> 
 					So naturally this was an instant hit for me.`
       },
       {

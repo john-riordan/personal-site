@@ -16,7 +16,7 @@ export default [
     title: "Fire of Love",
     description: `
 			This biopic/documentary of a volcanologist couple burns brighter than anything 
-			I've seen in quite a while. Absolutely stunning visuals, and the volcano 🌋 
+			I've seen in quite a while. Absolutely stunning visuals, and the volcano 
 			footage is good too. A must watch.
 		`,
     date: new Date("December 2, 2022 10:00:00"),
